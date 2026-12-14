@@ -5,12 +5,13 @@ date:   2024-07-25 11:41:41 +0200
 permalink:  /:title/
 ---
 
+
 INRIA and CNRS "chargé de recherche" positions offer unique conditions of freedom to do first-grade research: lifelong contract, no teaching involved. The application process is  challenging, but it's definitely worth it! The goal of this guide is to make the application process as easy as possible.
 
 It only reflects my particular opinion and limited experience of going through it, and helping people with it since 2022.
 Feedback is most welcome!
 
-INRIA has issued a very useful guide: [Advice for Applicants for a Young Graduate Scientist Position at INRIA](https://www.inria.fr/sites/default/files/2021-01/CE_guide-applicant-CRCN.pdf).
+INRIA has issued a very useful guide: [Advice for Applicants for a Young Graduate Scientist Position at INRIA](https://www.inria.fr/sites/default/files/2021-01/CE_guide-applicant-CRCN.pdf). CNRS Section 2 [also has one](https://www.cn2.fr/wp-content/uploads/sites/52/2025/12/Criteres-section2-fr.pdf) and Eloi Tanguy has a [similar page](https://eloitanguy.github.io/blog/2026/cnrs_advice/), for CNRS.
 
 The key points are:
 - the application requires lots of work and communication with the teams you apply to: start as soon as possible, no later than October
@@ -20,7 +21,7 @@ The key points are:
 - ask for a lot of feedback on every part of your application (project discussion and proofreading, audition rehearsals)
 
 
-### Most important advice: talk to many people
+## Most important advice: talk to many people
 Those selection processes are very peculiar and very different from what you've been used to in your PhD and postdoc. **You need to talk to as many people as possible!** There are three categories of person to contact:
 - senior researchers having been involved in the process for several years. Talking to past members of the jury is priceless: they will tell you what the jury is looking for in candidates! Current members of the jury will rightfully decline speaking with you, as this is not ethical. Do not put them in an uncomfortable position by contacting them.
 - heads and members of the various teams you apply to. They should give you feedback on your application file, and organize rehearsals with you. If they don't, it's not a very good sign.
@@ -34,7 +35,7 @@ Do not be afraid of contacting people, even if you don't know them. Most people 
 
 Have your PhD and postdoc advisors help you too; beware though that they are very familiar with your work and are not representative of a typical jury member.
 
-### Global timeline: start before October!
+## Global timeline: start before October!
 **Laying out a full research project for 5/10 years requires several months of intensive work**.
 The CNRS deadline is usually around the beginning of January (in 2024 it was more end of January, we'll see if it's a permanent change), the INRIA one is end of January/February. **You must contact the potential hosting teams around October** of the previous year, not after. The teams will ask you to come do a presentation to evaluate your compatibility and discuss a common project, and they will give feedback on your research project.
 All this takes time, so do not wait for December to do it. A team may be interested by your profile, but already have candidates.
@@ -42,7 +43,7 @@ All this takes time, so do not wait for December to do it. A team may be interes
 If you read this soon enough, I encourage you to **start writing a rough draft of a few pages as soon as you start your postdoc**, and begin working on it research-wise right away: it's much better if, the day of the audition, the jury sees that your project is grounded in concrete work, that you have already started working on.
 Starting as early as possible will make it  easier to get publications on the topics of your research project, which helps tremendously.
 
-### CNRS/INRIA differences
+## CNRS/INRIA differences
 Disclaimer: I know INRIA better.
 
 - **research project format**:
@@ -52,19 +53,19 @@ Disclaimer: I know INRIA better.
 - **affectation and integration into hosting team**:
     - For CNRS the recruitment is national, and you _suggest_ 2 or 3 teams for your integration (if you get accepted, CNRS decides where to send you, which may or may not be one of those teams).
     You mention the teams, each in a paragraph, at the end of your research project, and spend 30 seconds per team at the end of your oral presentation, to explain why they'd be a good match.
-    You should still work on your integration and know what the people in the team are doing, and how you'd like to work with them, but the philosophy is, very roughly, that you should be able to lead your research in any lab, and that the surrounding people do not matter this much (my 2 cents from gathered feedbacks). This may differ between section 7 (computer science) and section 41 (maths).
+    You should still work on your integration and know what the people in the team are doing, and how you'd like to work with them, but the philosophy is, very roughly, that you should be able to lead your research in any lab, and that the surrounding people do not matter this much (my 2 cents from gathered feedbacks). This may differ between section 2 and 3 (computer science) and section 1 (maths).
     - INRIA is very different: you have one application file per INRIA center (there are 9 in France). Inside a center, you apply for a team (you have the possibility to not specify one, but it makes a bad impression: it means that there is no team for which you are a perfect fit).
     Your application file is thus very different from CNRS: the targeted team must appear frequently in it. In your whole research project, you must show what you will bring them, what they can help you with, why you are similar but complementary, who you'll interact with, etc.
     Finally, for INRIA, since you apply in a team, its support is essential. Even more that for CNRS, you should contact the hosting team early.
 
-### Document 1: Summary of past research
+## Document 1: Summary of past research
 Show that there is coherence in your past works, that you took initiatives, that all your works interact nicely in a grand scheme that defines your identity and uniqueness as a researcher. It should not be perceived as a sequence of unrelated works that were proposed by your PhD advisors.
 **Do not be too technical**, summarize in layman's term. Show that you understood what were the big challenges of your field, and how you contributed to solving them.
 
-### Document 2: The research project
+## Document 2: The research project
 Writing the research project is the hardest (but also very interesting) part of the application. **Ask at least 3 successful candidates from past years their research project, to see what worked**.
 
-#### The right balance: ambitious but realistic
+### The right balance: ambitious but realistic
 Writing the research project is a very different exercise from what we're used to in PhD/postdoc research statement.
 Understand that CNRS and INRIA chargé de recherche are lifelong positions. In your project, you must show that you have research ideas for your whole life, and not just for the next 3 years. The difficulty is that your project should:
 - be ambitious: show that you have a direction for roughly the next 10 years
@@ -79,8 +80,8 @@ You should show thematic mobility, while remaining coherent with your past resea
 On the other hand, to avoid giving the impression that your project is just wishful thinking, **show the jury that you have already started tackling some of the first steps in your research project** (ideally you have already published it, but if not, it could be by contacting other researchers, by knowing the related literature, by organizing reading groups, etc).
 **In general, if you have only worked on continuation of your PhD project, it sends the jury a very bad signal regarding your autonomy in terms of generating new ideas and directions**.
 
-#### Composition of the jury: speak to everybody
-Your application will be read in details by 1 or 2 expert reviewers, that know your field very well. But, beware that the rest of the jury will be much less familiar with your line of work, and most probably only skim through the introduction. Having a look at the composition of the jury (it is public, for example [here for Section 7 of CNRS](https://section7.cnrs.fr/#composition) and [here for INRIA in 2024](https://www.inria.fr/fr/chargees-et-charges-de-recherche-de-classe-normale-crcn)) is a good idea to realize the diversity of your audience - and to guess who your reviewer will be. The reviewer is usually the one that asks the first questions during the audition, so knowing their interests helps you prepare.
+### Composition of the jury: speak to everybody
+Your application will be read in details by 1 or 2 expert reviewers, that know your field very well. But, beware that the rest of the jury will be much less familiar with your line of work, and most probably only skim through the introduction. Having a look at the composition of the jury (it is public, for example [here for Section 3 of CNRS](https://www.section3.cnrs.fr/#composition) and [here for INRIA in 2026](https://www.inria.fr/fr/chargees-et-charges-de-recherche-de-classe-normale-crcn)) is a good idea to realize the diversity of your audience - and to guess who your reviewer will be. The reviewer is usually the one that asks the first questions during the audition, so knowing their interests helps you prepare.
 
 In short: **be precise, for the specialists, but be understandable, for the rest of the jury**. We tend to focus on the first part and ignore the second.
 
@@ -98,9 +99,9 @@ Give illustrations, give orders of magnitude, do periodic recaps in your talk.  
 Do not write too much maths, it's very hard to parse in a short presentation. Show that you are able to popularize your research, to speak to many. **Technicality is the enemy here, you're not writing a research article, not even an abstract**.
 
 
-### The oral
-#### Timing
-Presentations are short (15 min for CNRS section 7, 20 min for INRIA). There is no room for approximation or hesitation, your presentation must be meticulously prepared.
+## The oral
+### Timing
+Presentations are short (15 min for CNRS section 3, 20 min for INRIA; check as this may evolve every year). There is no room for approximation or hesitation, your presentation must be meticulously prepared.
 
 The usual plan is:
 - 1 slide of career summary (place and topics for PhD and Postdocs)
@@ -113,7 +114,7 @@ The usual plan is:
 On the contrary, the summary of your career and past works basically only serves to justify why you are the ideal person to carry on this research project.
 Be quick on these parts, don't brag too much. **See it as a stepping stone for the real deal: your project**.
 
-#### Practical organization of the audition and its consequences for you
+### Practical organization of the audition and its consequences for you
 
 For CNRS: the jury gathers for 1 week, hears roughly 35 candidates (7/8 per day). Then the weekend passes, and they meet for 3 other days to rank the candidates. That is a lot, and draining.
 When they meet on day 6, one week has passed since they heard the first candidates. They do take notes, but **your goal is to help them remember you**.
@@ -125,7 +126,7 @@ This is a step back on your research that is probably new, but mandatory.
 
 
 
-#### Adapted content
+### Adapted content
 The composition of the jury is very important. Out of roughly 15 persons, maybe 2 or 3 only work in your domain.
 Even more than in the research project (that, I think, many members of the jury do not read), it is very important that you **speak to everybody**, at least in the introduction and in your first 2-3 slides.
 You should aim at getting questions from more than 5 persons in the audience, not just the 2-3 experts.
@@ -144,7 +145,7 @@ Various stuff:
 - have backup technical slides if you want
 
 
-#### Rhythm
+### Rhythm
 
 You should know your presentation by heart, especially because you're likely to be stressed in the beginning.
 Then hopefully after a few seconds you get into the presentation; knowing the intro by heart helps getting through this hard phase.
@@ -153,7 +154,7 @@ Be prepared to speak exactly for the amount of time you're allowed; if it's too 
 Do not try to force as much content as possible; on the contrary, taking breaks to summarize what you just said (e.g. after your past works, and before diving into your project) allows jury members outside of your area of expertise to catch up. Remember, you can lose them more easily than you think.
 
 
-#### Questions
+### Questions
 The questions session lasts between 15 min (CNRS) and 20 (INRIA). Answer precisely and concisely. It's very frustrating for the jury to not be able to ask all their questions for lack of time, because the candidate took too much time to answer some questions.
 It's OK to say that you don't know, don't lie.
 
@@ -162,13 +163,14 @@ Some frequent questions:
 - "what is THE big problem that you'd want to solve in the next 10 years" this is clearly related to the big question "who are you as a researcher?" whose answer must be crystal clear for you
 - "what is the work that you're the most proud of": show that you are able to evaluate your own work, to take a step back on it. It also defines who you are: you like this work because of its practical impact, because it solved a theoretical question, etc.
 - questions about your publication strategy: why this conference vs this journal, open access vs paywalled journal, etc. Show that you are aware of the various things at stake (open access research, publication delays, different audience) and that you did not just follow blindly what your advisors said. Show that you are ready to choose where to publish by yourself.
+- why did you apply to CNRS/INRIA rather than a Maître de conférence position?
 
-### Learn the many implicit rules
-This is a major reason why you should discuss with people: there are many little unwritten things to know. For example, the year I applied to CNRS, in addition to section 7, I applied for section 41, but in the "mathematics" track. Little did I know that, as an optimizer, I belonged to the "mathematics and applications" track (I did not get auditioned in section 41 :).
+## Learn the many implicit rules
+This is a major reason why you should discuss with people: there are many little unwritten things to know. For example, the year I applied to CNRS, in addition to section 3, I applied for section 1, but in the "mathematics" track. Little did I know that, as an optimizer, I belonged to the "mathematics and applications" track (I did not get auditioned in section 1 :).
 
 For some projects, it's important to show that you handle applications; for some it's not, etc. You can only learn of all this by talking to experienced people.
 
-For CNRS, know the different culture and expectations between Sections 6, 7 and 41.
+For CNRS, know the different culture and expectations between Sections 1 (Maths), 2 and 3 (Computer Science).
 
 For INRIA, know that the jury likes to see that your project has an applicative part, and a methodological part.
 
@@ -176,6 +178,9 @@ Show that you have been proactive in your preparation: instead of saying "this i
 
 
 *Thanks to all the people that gave me advice when I was preparing: R. Gribonval, P. Goncalves, A. Gramfort, J. Salmon, L. Rosasco, S. Villa, F. Iutzeler, A. Garivier, J. Malick, R. Flamary, O. Cappé, I. Waldspurger, S. Barthelmé, N. Le Bihan and apologies to anyone I forgot.*
+
+
+
 
 <!-- epart from what you did previously. it gave you tools and techniques to address a bigger problem, but avoid at all cost giving the impression that you find a nice little niche domain to work on, that you'll continue exploiting for a few years and then run out of ideas.
  -->
