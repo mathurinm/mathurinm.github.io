@@ -48,12 +48,12 @@ You can find more details on my [résumé (11/2026)](/assets/pdf/CV_Mathurin_MAS
 ## People
 Current team:
 - [Georges Le Bellier](https://lebellig.github.io), Postdoc/RE, since May 2026.
-- [Anne Gagneux](https://annegnx.github.io), PhD student from Ponts/MVA co-supervised with Emmanuel Soubies and Rémi Gribonval, since April 2023 (defense Dec. 2026).
 - [Octave Leroy](https://octaveleroy.github.io/), PhD student co-supervised with Quentin Bertrand and Rémi Gribonval, since Nov. 2026.
 - [Richard Gozan](https://richardgozan.github.io/), PhD student co-supervised with Quentin Bertrand and Paulo Goncalves, since Nov. 2026.
 
 
 Alumni:
+- [Anne Gagneux](https://annegnx.github.io), PhD student from Ponts/MVA co-supervised with Emmanuel Soubies and Rémi Gribonval, Apr. 2023 -- Dec. 2026. Awarded the L'Oréal-Unesco prize for women in science.
 - [Alexandre Lagier](https://www.linkedin.com/in/alexandre-lagier-168558212/), M2 intern from ENS Lyon, co-supervised with Ségolène Martin and Anne Gagneux, Feb. 2026 - July 2026.
 - [Orel Mazor](https://www.linkedin.com/in/orel-mazor-415a962a6/), M1 intern from Mines Paris, co-supervised with Quentin Bertrand and Rémi Emonet, Jan. 2026 -- Aug. 2026.
 - [Ishan Nath](https://uk.linkedin.com/in/ishan-nath/), M2 intern from ENS Lyon, co-supervised with Quentin Bertrand, Apr. 2026 -- Aug. 2026. Now PhD student at Oxford.
