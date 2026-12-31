@@ -37,7 +37,7 @@ I hold a PhD from Télécom Paris and Inria Saclay
     [Joseph Salmon](https://josephsalmon.eu/)
 and [Alexandre Gramfort](http://alexandre.gramfort.net/).
 In my PhD, I improved the efficiency of brain signals reconstruction algorithms
-(more details [here](http://www.theses.fr/s163051)), which involved optimization, sparsity and high dimensional statistics. I received the PGMO PhD prize for this work.
+(more details [here](https://theses.fr/2019SACLT053)), which involved optimization, sparsity and high dimensional statistics. I received the PGMO PhD prize for this work.
 You can find more details on my [résumé (11/2026)](/assets/pdf/CV_Mathurin_MASSIAS_EN.pdf) and my
  [list of publications](/research).
 
